@@ -1,8 +1,14 @@
 ## Visitors
 
+### 2027
+
+* Massimiliano Di Matteo (Naples, Italy), 18/1-31/1.
+* Rosa Cascella (Naples, Italy), 7/1-25/3. 
+
 ### 2026 
 
-* Xin Fang (Aachen, Germany), 28/10.
+* Andrzej Zuk (Paris, France), 2/12-3/12.
+* Simon Lentner (Okinawa, Japan), 17/11-21/11.
 * Giovanna Carnovale (Padova, Italy), 21/10-24/10. 
 * Nicolás Andruskiewitsch (Córdoba, Argentina), 30/9-7/10.
 * Juan Cuadra (Almería, Spain), 7/9-12/9.
