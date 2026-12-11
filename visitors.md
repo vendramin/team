@@ -1,5 +1,10 @@
 ## Visitors
 
+### 2027
+
+* Massimiliano Di Matteo (Naples, Italy), 18/1-31/1.
+* Rosa Cascella (Naples, Italy), 7/1-25/3. 
+
 ### 2026 
 
 * Andrzej Zuk (Paris, France), 16/12-17-12.
