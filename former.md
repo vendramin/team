@@ -19,7 +19,8 @@ is [here](https://leandrovendramin.org/heckenberger/).
 
 #### PhD
 
-* Yufei Qin (cosupervised with [Guodong Zhou](https://scms.fudan.edu.cn/info/3070/3990.htm)). [Thesis](files/qin.pdf). Defended: 06/2026.
+* Davide Ferri. Supervisors: A. Ardizzoni, L. Vendramin. [Thesis](https://leandrovendramin.org/files/ferri.pdf). Defended: 12/2026.
+* Yufei Qin. Supervisors: L. Vendramin, G. Zhou. [Thesis](htpps://leandrovendramin.org/files/qin.pdf). Defended: 06/2026.
 * Santiago Ramírez. Supervisor: L. Vendramin. [Thesis (in Spanish)](https://leandrovendramin.org/files/ramirez.pdf). Defended: 10/2025.
-* Senne Trappeniers. Supervisors: A. Van Antwerpen and L. Vendramin. [Thesis](https://leandrovendramin.org/files/trappeniers.pdf). Defended: 9/2025.
+* Senne Trappeniers. Supervisors: A. Van Antwerpen, L. Vendramin. [Thesis](https://leandrovendramin.org/files/trappeniers.pdf). Defended: 9/2025.
 * Emiliano Acri. Supervisor: L. Vendramin. [Thesis (in Spanish)](https://leandrovendramin.org/files/acri.pdf). Defended: 5/2025. 

@@ -2,6 +2,8 @@
 
 ### 2026 
 
+* Andrzej Zuk (Paris, France), 16/12-17-12.
+* Simon Lentner (Okinawa, Japan), 17/11-21/11.
 * Xin Fang (Aachen, Germany), 28/10.
 * Giovanna Carnovale (Padova, Italy), 21/10-24/10. 
 * Nicolás Andruskiewitsch (Córdoba, Argentina), 30/9-7/10.
